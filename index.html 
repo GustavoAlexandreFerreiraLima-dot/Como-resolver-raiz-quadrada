@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tratado digital do Sistema MVT: Método do Valor Teórico, MVTE e MVTR.">
+<title>Sistema MVT — Tratado de Gustavo Alexandre Ferreira Lima</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <span class="tag">Tratado digital · Matemática</span>
+ <h1>Sistema MVT<br><span style="color:var(--cyan)">Método do Valor Teórico</span></h1>
+ <p>Um sistema autoral de investigação de raízes quadradas por análise de finais, formação de valores teóricos, organização de grupos, transporte de sobras e validação pelo quadrado do resultado.</p>
+ <div class="author">Autor e criador: Gustavo Alexandre Ferreira Lima</div>
+</header>
+<main class="wrap">
+<nav aria-label="Navegação do tratado">
+ <a href="#sumario">Sumário</a><a href="#fundamentos">Fundamentos</a><a href="#filtro">Filtro</a><a href="#mvt">MVT</a>
+ <a href="#casa50">Casa do 50</a><a href="#mvte">MVTE</a><a href="#mvtr">MVTR</a><a href="#calculadoras">Calculadoras</a>
+ <a href="#exemplos">Exemplos</a><a href="#limites">Limites e validação</a><a href="#ensino">Aplicação escolar</a><a href="#exercicios">Exercícios</a>
+</nav>
+
+<section id="sumario">
+ <div class="kicker">Abertura</div><h2>Como navegar pelo Sistema MVT</h2>
+ <div class="panel">
+  <p>Este material reúne os três procedimentos apresentados pelo autor: MVT, MVTE e MVTR. Cada um tem uma finalidade própria. O tratado mantém as regras já descritas e separa as partes que ainda precisam de exemplos adicionais para serem formalizadas por completo.</p>
+  <div class="toc">
+   <a href="#fundamentos"><b>01 · Fundamentos</b><br><small>Quadrados, raízes e prova.</small></a>
+   <a href="#filtro"><b>02 · Triagem dos finais</b><br><small>Identificar finais impossíveis.</small></a>
+   <a href="#mvt"><b>03 · MVT</b><br><small>Raízes inteiras exatas.</small></a>
+   <a href="#casa50"><b>04 · Casa do 50</b><br><small>Atalho para uma faixa específica.</small></a>
+   <a href="#mvte"><b>05 · MVTE</b><br><small>Grupos e transporte de sobras.</small></a>
+   <a href="#mvtr"><b>06 · MVTR</b><br><small>Casas decimais por pares de zeros.</small></a>
+   <a href="#calculadoras"><b>07 · Bancada interativa</b><br><small>Calculadoras demonstrativas.</small></a>
+   <a href="#exemplos"><b>08 · Exemplos resolvidos</b><br><small>Conferência dos resultados.</small></a>
+   <a href="#limites"><b>09 · Limites e validação</b><br><small>O que o filtro prova e o que não prova.</small></a>
+   <a href="#exercicios"><b>10 · Exercícios</b><br><small>Prática com gabarito.</small></a>
+  </div>
+ </div>
+ <div class="grid">
+  <article class="panel"><span class="badge">MVT</span><h3>Valor Teórico</h3><p>Procedimento principal para investigar raízes quadradas inteiras exatas, com separação dos dois últimos algarismos, trava da base e teste dos finais candidatos.</p></article>
+  <article class="panel gold"><span class="badge gold">MVTE</span><h3>Valor Teórico Encadeado</h3><p>Ampliação para radicandos maiores, organizados em grupos, com cálculo de sobra e transporte para o grupo seguinte.</p></article>
+  <article class="panel violet"><span class="badge" style="color:var(--violet)">MVTR</span><h3>Valor Teórico Recursivo</h3><p>Aplicação repetida do princípio do MVT para investigar casas decimais, acrescentando pares de zeros e reaproveitando resultados e sobras.</p></article>
+ </div>
+</section>
+
+<section id="fundamentos">
+ <div class="kicker">Capítulo 01 · Base matemática</div><h2>Fundamentos: quadrados e raízes</h2>
+ <div class="panel">
+  <h3>O que é elevar ao quadrado?</h3>
+  <p>Elevar um número ao quadrado significa multiplicá-lo por ele mesmo. Essa operação é a base da conferência de uma raiz quadrada.</p>
+  <div class="formula">3² = 3 × 3 = 9
+7² = 7 × 7 = 49
+12² = 12 × 12 = 144</div>
+  <h3>O que significa encontrar uma raiz quadrada exata?</h3>
+  <p>Uma raiz quadrada inteira é exata quando existe um número inteiro que, multiplicado por ele mesmo, produz exatamente o radicando.</p>
+  <div class="paper"><b>Exemplo:</b><hr><div class="blue">√144 = 12</div><div>12 × 12 = 144</div><div class="green">A multiplicação confirma a raiz.</div></div>
+  <h3>O papel da validação</h3>
+  <p>Uma hipótese pode parecer adequada durante a busca. A confirmação final é feita multiplicando o candidato por ele mesmo e comparando o resultado com o número original.</p>
+  <div class="callout"><b>Princípio de conferência do sistema:</b> um candidato só é raiz quadrada inteira exata quando seu quadrado é igual ao radicando.</div>
+ </div>
+</section>
+
+<section id="filtro">
+ <div class="kicker">Capítulo 02 · Triagem de entrada</div><h2>Como identificar finais impossíveis</h2>
+ <div class="panel">
+  <h3>A regra dos quadrados de 0 a 9</h3>
+  <p>Observe o último algarismo do número que está dentro da raiz. Depois, verifique os quadrados dos algarismos de 0 a 9. Se nenhum deles produzir aquele algarismo como final, o número não pode ser um quadrado perfeito inteiro.</p>
+  <div class="table-wrap"><table>
+   <thead><tr><th>Algarismo</th><th>Multiplicação</th><th>Quadrado</th><th>Último algarismo</th></tr></thead>
+   <tbody>
+    <tr><td>0</td><td>0 × 0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1 × 1</td><td>1</td><td>1</td></tr>
+    <tr><td>2</td><td>2 × 2</td><td>4</td><td>4</td></tr><tr><td>3</td><td>3 × 3</td><td>9</td><td>9</td></tr>
+    <tr><td>4</td><td>4 × 4</td><td>16</td><td>6</td></tr><tr><td>5</td><td>5 × 5</td><td>25</td><td>5</td></tr>
+    <tr><td>6</td><td>6 × 6</td><td>36</td><td>6</td></tr><tr><td>7</td><td>7 × 7</td><td>49</td><td>9</td></tr>
+    <tr><td>8</td><td>8 × 8</td><td>64</td><td>4</td></tr><tr><td>9</td><td>9 × 9</td><td>81</td><td>1</td></tr>
+   </tbody>
+  </table></div>
+  <div class="formula">Finais que aparecem nos quadrados:
+0, 1, 4, 5, 6, 9
+
+Finais que NÃO aparecem:
+2, 3, 7, 8</div>
+  <div class="caution"><b>Regra de identificação:</b> se o número que perdeu a raiz termina em 2, 3, 7 ou 8, sua raiz quadrada não é inteira exata. No vocabulário deste filtro, ele é classificado como uma raiz com parte decimal.</div>
+  <h3>Exemplos do filtro</h3>
+  <div class="grid2">
+   <div class="paper"><b>√202</b><hr><div class="blue">Último algarismo: 2</div><div>Não existe algarismo de 0 a 9 cujo quadrado termine em 2.</div><div class="green">Não tem raiz inteira exata.</div></div>
+   <div class="paper"><b>√343</b><hr><div class="blue">Último algarismo: 3</div><div>Nenhum dos quadrados de 0 a 9 termina em 3.</div><div class="green">Não tem raiz inteira exata.</div></div>
+   <div class="paper"><b>√127</b><hr><div class="blue">Último algarismo: 7</div><div>Nenhum dos quadrados de 0 a 9 termina em 7.</div><div class="green">Não tem raiz inteira exata.</div></div>
+   <div class="paper"><b>√188</b><hr><div class="blue">Último algarismo: 8</div><div>Nenhum dos quadrados de 0 a 9 termina em 8.</div><div class="green">Não tem raiz inteira exata.</div></div>
+  </div>
+  <h3>Quando o final é possível?</h3>
+  <p>Se o número termina em 0, 1, 4, 5, 6 ou 9, ele apenas passa pelo primeiro filtro. Isso não confirma que tenha raiz inteira exata. É necessário continuar o MVT e fazer a prova pelo quadrado.</p>
+  <div class="paper"><b>Exemplo de final possível, mas que precisa ser testado:</b><hr><div class="blue">√144 → final 4, compatível com quadrado perfeito.</div><div>12 × 12 = 144</div><div class="green">Neste caso, a raiz inteira exata é 12.</div><hr><div class="blue">√194 → final 4, também compatível com o filtro.</div><div>Mas o filtro sozinho não prova que 194 tenha raiz inteira exata.</div></div>
+  <h3>Filtro complementar: zeros no final</h3>
+  <p>Um quadrado perfeito terminado em zero precisa ter uma quantidade par de zeros finais. Se a quantidade de zeros no final for ímpar, o número não pode ser um quadrado perfeito inteiro.</p>
+  <div class="formula">1.000 termina com 3 zeros → não é quadrado perfeito.
+10.000 termina com 4 zeros → passa por este filtro, mas ainda precisa ser testado.</div>
+ </div>
+</section>
+
+<section id="mvt">
+ <div class="kicker">Capítulo 03 · Método principal</div><h2>MVT — Método do Valor Teórico</h2>
+ <div class="panel">
+  <p>O MVT organiza a investigação da raiz quadrada inteira em etapas. No tratado, ele é apresentado para radicandos de 3 ou 4 algarismos.</p>
+  <ol class="steps">
+   <li><div><b>Separação:</b> separar os dois últimos algarismos à direita. O bloco da frente fica com 1 algarismo em um número de 3 algarismos ou 2 algarismos em um número de 4 algarismos.</div></li>
+   <li><div><b>Trava da base:</b> encontrar o maior inteiro cujo quadrado não ultrapassa o bloco inicial. Essa base determina a dezena inicial da raiz.</div></li>
+   <li><div><b>Valor teórico:</b> observar o último algarismo do radicando e escolher os finais possíveis da raiz.</div></li>
+   <li><div><b>Prova real:</b> multiplicar o candidato por ele mesmo. Se não coincidir com o radicando, testar o outro final possível, quando houver.</div></li>
+  </ol>
+  <div class="formula">N = 100A + B
+
+x² ≤ A &lt; (x + 1)²
+
+T = 10x + y
+
+Confirmação: T × T = N</div>
+  <h3>Tabela de finais possíveis da raiz</h3>
+  <div class="table-wrap"><table><thead><tr><th>Final do radicando</th><th>Finais possíveis da raiz</th><th>Exemplo de quadrado</th></tr></thead><tbody>
+   <tr><td>0</td><td>0</td><td>10² = 100</td></tr><tr><td>1</td><td>1 ou 9</td><td>11² = 121; 19² = 361</td></tr>
+   <tr><td>4</td><td>2 ou 8</td><td>12² = 144; 18² = 324</td></tr><tr><td>5</td><td>5</td><td>15² = 225</td></tr>
+   <tr><td>6</td><td>4 ou 6</td><td>14² = 196; 16² = 256</td></tr><tr><td>9</td><td>3 ou 7</td><td>13² = 169; 17² = 289</td></tr>
+  </tbody></table></div>
+  <h3>Exemplo resolvido: √2916</h3>
+  <div class="paper">
+   <b>Resolução organizada no papel</b><hr>
+   <div class="blue">1. Separação: [29] | [16]</div>
+   <div class="blue">2. Trava: 5² = 25 ≤ 29 e 6² = 36 &gt; 29</div>
+   <div class="blue">3. Início da raiz: 5_</div>
+   <div class="blue">4. O radicando termina em 6; finais possíveis: 4 ou 6.</div>
+   <hr><div>54 × 54 = 2916</div><div class="green">Raiz exata: 54</div>
+  </div>
+  <div class="callout">A trava localiza a faixa inicial. A escolha do final gera candidatos. A multiplicação final é a confirmação global.</div>
+ </div>
+</section>
+
+<section id="casa50">
+ <div class="kicker">Capítulo 04 · Atalho específico</div><h2>Atalho da Casa do 50</h2>
+ <div class="panel gold">
+  <p>O tratado apresenta a Casa do 50 como um atalho para quadrados perfeitos situados entre 2.601 (51²) e 3.481 (59²). Nessa faixa, subtrai-se 25 dos dois primeiros algarismos para obter o segundo algarismo da raiz, mantendo o primeiro algarismo como 5.</p>
+  <div class="formula">Para os quadrados perfeitos da faixa indicada:
+
+Primeiros dois algarismos − 25
+= segundo algarismo da raiz
+
+A raiz fica entre 51 e 59.</div>
+  <div class="grid2">
+   <div class="paper"><b>√2601</b><hr><div class="blue">26 − 25 = 1</div><div class="green">Raiz: 51</div><div>51 × 51 = 2601</div></div>
+   <div class="paper"><b>√2809</b><hr><div class="blue">28 − 25 = 3</div><div class="green">Raiz: 53</div><div>53 × 53 = 2809</div></div>
+   <div class="paper"><b>√3249</b><hr><div class="blue">32 − 25 = 7</div><div class="green">Raiz: 57</div><div>57 × 57 = 3249</div></div>
+   <div class="paper"><b>Faixa de aplicação</b><hr><div class="blue">51² = 2601</div><div class="blue">59² = 3481</div><div class="green">Usar somente na faixa e nas condições descritas.</div></div>
+  </div>
+  <div class="caution">Este atalho é apresentado como uma regra específica do tratado. Não deve ser generalizado para qualquer número ou qualquer intervalo sem demonstração adicional.</div>
+ </div>
+</section>
+
+<section id="mvte">
+ <div class="kicker">Capítulo 05 · Método para números maiores</div><h2>MVTE — Método do Valor Teórico Encadeado</h2>
+ <div class="panel gold">
+  <p>O MVTE amplia o sistema para radicandos com 5 ou mais algarismos. A ideia central registrada é resolver o primeiro grupo, obter a sobra, transportá-la para o grupo seguinte e unir os valores teóricos encontrados.</p>
+  <h3>Formação dos grupos</h3>
+  <ul>
+   <li>Quando a quantidade de algarismos do radicando é ímpar, o primeiro grupo tem 3 algarismos.</li>
+   <li>Quando a quantidade de algarismos é par, o primeiro grupo tem 4 algarismos.</li>
+   <li>Depois do primeiro grupo, os grupos seguintes são organizados com 4 algarismos, conforme a regra geral do tratado.</li>
+   <li>Esclarecimento posterior do autor: quando houver mais de um grupo de 3 algarismos, eles ficam juntos no início; não se alterna 3, 4, 3, 4. Uma estrutura indicada como exemplo é 3 | 3 | 3 | 4 | 4.</li>
+  </ul>
+  <div class="diagram"><div class="node">Grupo inicial</div><div class="arrow">→</div><div class="node">Base e sobra</div><div class="arrow">→</div><div class="node">Próximo grupo</div><div class="arrow">→</div><div class="node">União e prova</div></div>
+  <h3>Etapas registradas do encadeamento</h3>
+  <ol class="steps">
+   <li><div><b>Base e sobra:</b> aplicar o MVT ao primeiro grupo e subtrair o quadrado da base para obter a sobra.</div></li>
+   <li><div><b>Transporte:</b> descer a sobra e juntá-la à frente do próximo grupo numérico.</div></li>
+   <li><div><b>Ajuste:</b> considerar o peso da base anterior (2 × base). O tratado também menciona ajustar uma casa excedente à casa anterior que liga os grupos.</div></li>
+   <li><div><b>União:</b> unir os valores teóricos dos grupos e validar o resultado global elevando-o ao quadrado.</div></li>
+  </ol>
+  <div class="formula">Primeiro grupo → base → sobra
+
+Sobra + próximo grupo → novo valor de trabalho
+
+Valores teóricos dos grupos → raiz candidata
+
+Prova global: (raiz candidata)² = radicando</div>
+  <h3>Exemplo registrado: √15129</h3>
+  <div class="paper"><b>Sequência apresentada no tratado</b><hr>
+   <div class="blue">Grupos: [151] | [29]</div><div class="blue">12² = 144</div>
+   <div class="blue">Sobra: 151 − 144 = 7</div><div class="blue">Junta: 729</div>
+   <div class="blue">Raiz candidata: 123</div><hr><div>123 × 123 = 15129</div><div class="green">Resultado confirmado: 123</div>
+  </div>
+  <h3>Exemplo registrado: √15492096</h3>
+  <div class="paper"><b>Sequência apresentada no tratado</b><hr>
+   <div class="blue">Grupos: [1549] | [2096]</div><div class="blue">39² = 1521</div>
+   <div class="blue">Sobra: 1549 − 1521 = 28</div><div class="blue">Junta: 282096</div>
+   <div class="blue">Raiz candidata: 3936</div><hr><div>3936 × 3936 = 15492096</div><div class="green">Resultado confirmado: 3936</div>
+  </div>
+  <div class="caution"><b>Formalização em desenvolvimento:</b> as explicações disponíveis ainda não especificam todas as operações intermediárias do transporte, do peso 2 × base e do ajuste de casas. Por isso, este tratado registra as regras e os exemplos informados, mas não inventa uma calculadora automática do MVTE. A condição exata para todos os casos de agrupamento e sobras menores também precisa de exemplos completos do autor.</div>
+ </div>
+</section>
+
+<section id="mvtr">
+ <div class="kicker">Capítulo 06 · Método recursivo</div><h2>MVTR — Método do Valor Teórico Recursivo</h2>
+ <div class="panel violet">
+  <p>O MVTR é descrito pelo autor como “MVT dentro do MVT”. O princípio do método é aplicado repetidamente ao radicando ampliado para investigar casas decimais.</p>
+  <h3>Pares de zeros</h3>
+  <div class="table-wrap"><table><thead><tr><th>Zeros acrescentados</th><th>Multiplicação equivalente</th><th>Casas decimais investigadas</th></tr></thead><tbody>
+   <tr><td>2</td><td>× 100</td><td>1</td></tr><tr><td>4</td><td>× 10.000</td><td>2</td></tr><tr><td>6</td><td>× 1.000.000</td><td>3</td></tr><tr><td>8</td><td>× 100.000.000</td><td>4</td></tr>
+  </tbody></table></div>
+  <p>Depois de encontrar a base, o procedimento reutiliza o resultado anterior. Conforme esclarecimento do autor, as sobras também podem ser reaproveitadas para descobrir a casa seguinte. O processo pode continuar recursivamente.</p>
+  <div class="formula">Para k casas decimais:
+
+Radicando ampliado = N × 10^(2k)
+
+Aplicar o princípio do MVT ao valor ampliado
+
+Reposicionar a vírgula k casas à esquerda</div>
+  <h3>O que significa truncar?</h3>
+  <p>O esquema de pares de zeros, na forma apresentada, produz um resultado truncado para a quantidade de casas solicitada. Truncar significa manter as casas obtidas sem arredondar a última casa.</p>
+  <div class="paper"><b>Exemplo do tratado: √7 com duas casas</b><hr>
+   <div class="blue">7 × 10.000 = 70.000</div><div class="blue">264² = 69.696</div><div class="blue">265² = 70.225</div>
+   <div>69.696 ≤ 70.000 e 70.225 &gt; 70.000</div><hr><div class="green">Resultado truncado: 2,64</div>
+  </div>
+  <div class="callout">Orientação de uso informada pelo autor: o MVTR é especialmente indicado para radicandos pequenos, de até 4 algarismos. Essa orientação é apresentada como recomendação de aplicação do método.</div>
+ </div>
+</section>
+
+<section id="calculadoras">
+ <div class="kicker">Capítulo 07 · Bancada de cálculo</div><h2>Calculadoras demonstrativas</h2>
+ <p class="muted">As calculadoras abaixo exibem uma sequência de conferência. Elas ajudam a testar resultados, mas não substituem a explicação manual das regras próprias de cada método.</p>
+ <div class="grid2">
+  <div class="panel">
+   <h3>MVT · Raiz inteira exata</h3>
+   <label for="mvtN">Radicando de 3 ou 4 algarismos</label>
+   <input id="mvtN" inputmode="numeric" value="2916">
+   <button onclick="calcMVT()">Montar resolução</button>
+   <div id="mvtOut" class="result" aria-live="polite"></div>
+  </div>
+  <div class="panel violet">
+   <h3>MVTR · Aproximação decimal</h3>
+   <label for="mvtrN">Radicando positivo</label>
+   <input id="mvtrN" inputmode="decimal" value="7">
+   <label for="mvtrK">Quantidade de casas decimais</label>
+   <select id="mvtrK"><option value="1">1 casa · +2 zeros</option><option value="2" selected>2 casas · +4 zeros</option><option value="3">3 casas · +6 zeros</option><option value="4">4 casas · +8 zeros</option></select>
+   <button onclick="calcMVTR()">Montar resolução</button>
+   <div id="mvtrOut" class="result" aria-live="polite"></div>
+  </div>
+  <div class="panel gold">
+   <h3>Filtro · Final impossível?</h3>
+   <label for="filterN">Digite um número inteiro positivo</label>
+   <input id="filterN" inputmode="numeric" value="202">
+   <button onclick="calcFilter()">Verificar último algarismo</button>
+   <div id="filterOut" class="result" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="callout">A calculadora do MVTE não foi automatizada nesta versão porque as operações intermediárias completas de agrupamento e transporte ainda precisam ser definidas pelo autor com exemplos suficientes. O tratado preserva as regras documentadas sem preencher lacunas por suposição.</div>
+</section>
+
+<section id="exemplos">
+ <div class="kicker">Capítulo 08 · Conferência</div><h2>Exemplos reunidos</h2>
+ <div class="grid2">
+  <div class="paper"><b>MVT · √2916</b><hr><div class="blue">[29] | [16]</div><div class="blue">5² = 25 → início 5</div><div class="blue">Final 6 → 4 ou 6</div><div>54 × 54 = 2916</div><div class="green">Raiz = 54 ✓</div></div>
+  <div class="paper"><b>Casa do 50 · √3136</b><hr><div class="blue">31 − 25 = 6</div><div>Raiz candidata: 56</div><div>56 × 56 = 3136</div><div class="green">Raiz = 56 ✓</div></div>
+  <div class="paper"><b>MVTE · √15129</b><hr><div class="blue">[151] | [29]</div><div class="blue">12² = 144; sobra 7</div><div class="blue">Junta: 729</div><div>123 × 123 = 15129</div><div class="green">Raiz = 123 ✓</div></div>
+  <div class="paper"><b>MVTE · √15492096</b><hr><div class="blue">[1549] | [2096]</div><div class="blue">39² = 1521; sobra 28</div><div class="blue">Junta: 282096</div><div>3936 × 3936 = 15492096</div><div class="green">Raiz = 3936 ✓</div></div>
+  <div class="paper"><b>MVTR · √7 com duas casas</b><hr><div class="blue">7 × 10.000 = 70.000</div><div class="blue">264² = 69.696</div><div class="blue">265² = 70.225</div><div c
